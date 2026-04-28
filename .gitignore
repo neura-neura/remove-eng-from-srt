@@ -1,0 +1,17 @@
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
